@@ -14,8 +14,8 @@ from telegram.ext import (
 )
 
 # ================= الإعدادات =================
-TOKEN = os.getenv("BOT_TOKEN") or "9269503537:AAHS6iO0GlYvbq7t2GTZVMNKnThcKMDGd-A"
-ADMIN_ID = int(os.getenv("ADMIN_ID") or "8188265063")
+TOKEN = os.getenv("BOT_TOKEN") or "9212598764:AAF8yyPtxvbtaTNqxKxC33UwExhymrRsgLA"
+ADMIN_ID = int(os.getenv("ADMIN_ID") or "1068487293")
 EXCEL_FILE = "students_ideas.xlsx"
 RANGE_EXPORT_FILE = "filtered_reports.xlsx"
 TIMEZONE = timezone(timedelta(hours=3))  # توقيت اليمن (+03:00)
